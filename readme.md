@@ -23,7 +23,7 @@ The project contains a common homepage and separate folders for each member's po
 
 Folders used:
 
-1. _HomeScreen_
+1. _HomeScreen
     It contains home.html, home.css and home.js
 
 2. Anik
@@ -41,6 +41,6 @@ Folders used:
 
 
 
-To run the project, open the home.html file inside the _HomeScreen_ folder in your browser.
+To run the project, open the home.html file inside the _HomeScreen folder in your browser.
 
 This project is part of our learning experience in web development. Thank You.
