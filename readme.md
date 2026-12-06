@@ -76,7 +76,7 @@ To run the project, open the home.html file inside the _HomeScreen folder in you
 +--------------------------------------+
 |  Navigation Menu                     |
 +--------------------------------------+
-|  Header / Hero (Name + Photo)        |
+|  Header / Hero                       |
 +--------------------------------------+
 |  About Me                            |
 +--------------------------------------+
@@ -159,7 +159,7 @@ git push -u origin main
 ### Running Locally
 
 1. Clone or download the repository.
-2. Open `index.html` in any web browser.
+2. Open `home.html` in any web browser.
 
 ```bash
 git clone <your-repository-url>
