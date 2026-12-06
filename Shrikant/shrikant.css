@@ -1,5 +1,5 @@
 
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -11,9 +11,11 @@ body {
     background: #f5f6f8;
     color: #263445;
     line-height: 1.6;
+
+
 }
 
-/* Navigation Bar */
+
 header {
     background: #202b3d;
     color: white;
@@ -38,7 +40,7 @@ nav a:hover {
     color: #70a5ff;
 }
 
-/* Intro Section */
+
 .hero {
     background: #202b3d;
     color: white;
@@ -71,7 +73,7 @@ nav a:hover {
     margin: 0 auto 25px;
 }
 
-/* Button */
+
 .btn {
     display: inline-block;
     background: #ffcf65;
@@ -86,7 +88,7 @@ nav a:hover {
     background: white;
 }
 
-/* Main Sections */
+
 section {
     padding: 55px 8%;
     text-align: center;
@@ -98,7 +100,7 @@ section h2 {
     color: #202b3d;
 }
 
-/* Cards */
+
 .card,
 .about-box {
     background: white;
@@ -140,7 +142,7 @@ section h2 {
     margin-top: 15px;
 }
 
-/* Contact */
+
 #contact .card {
     max-width: 450px;
     margin: auto;
@@ -150,36 +152,10 @@ section h2 {
     margin-top: 20px;
 }
 
-/* Footer */
+
 footer {
     background: #202b3d;
     color: white;
     text-align: center;
     padding: 20px;
-}
-
-/* Mobile View */
-@media (max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    section {
-        padding: 40px 5%;
-    }
-
-    .cards {
-        flex-direction: column;
-        align-items: center;
-    }
 }
