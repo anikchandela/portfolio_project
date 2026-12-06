@@ -33,8 +33,6 @@ a {
     color: inherit;
 }
 
-
-
 header {
     position: sticky;
     top: 0;
@@ -43,7 +41,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 18px 8%;
-    background: #080d19eF;
+    background: #080d19ef;
     backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--border);
 }
@@ -76,8 +74,6 @@ nav a:hover {
     font-size: 24px;
     cursor: pointer;
 }
-
-
 
 section {
     padding: 90px 8%;
@@ -120,8 +116,6 @@ section h2 {
     letter-spacing: 2px;
     font-weight: 600;
 }
-
-
 
 .hero {
     min-height: 85vh;
@@ -210,8 +204,6 @@ section h2 {
     border: 5px solid #11182b;
 }
 
-
-
 .about-card,
 .education-card {
     max-width: 850px;
@@ -222,8 +214,6 @@ section h2 {
     font-size: 24px;
     margin: 10px 0;
 }
-
-
 
 .skills {
     display: flex;
@@ -246,8 +236,6 @@ section h2 {
     background: #252d45;
     transform: translateY(-4px);
 }
-
-
 
 .projects {
     display: grid;
@@ -277,14 +265,10 @@ section h2 {
     margin-top: 10px;
 }
 
-
-
 #learning .card {
     max-width: 850px;
     margin: auto;
 }
-
-
 
 .social-cards {
     display: grid;
@@ -354,7 +338,6 @@ section h2 {
     font-size: 22px;
 }
 
-
 .contact-card {
     max-width: 700px;
     margin: auto;
@@ -369,7 +352,6 @@ section h2 {
     font-size: 13px;
 }
 
-
 footer {
     padding: 30px 8%;
     text-align: center;
@@ -377,8 +359,6 @@ footer {
     color: var(--muted);
     font-size: 13px;
 }
-
-
 
 @media (max-width: 1000px) {
     .social-cards {
