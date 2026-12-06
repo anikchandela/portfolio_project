@@ -53,7 +53,7 @@ The project contains a common homepage and separate folders for each member's po
 Folders used:
 
 1. _HomeScreen
-    It contains home.html, home.css and home.js
+    It contains index.html, home.css and home.js
 
 2. Anik
     It contains anik.html, anik.css and anik.js
@@ -99,7 +99,7 @@ To run the project, open the home.html file inside the _HomeScreen folder in you
 portfolio_project/
 ├── _HomeScreen/
 │   ├── home.css
-│   ├── home.html
+│   ├── index.html
 │   └── home.js
 ├── Anik/
 │   ├── anik.css
@@ -157,7 +157,7 @@ git push -u origin main
 ### Running Locally
 
 1. Clone or download the repository.
-2. Open `home.html` in any web browser.
+2. Open `index.html` in any web browser.
 
 ```bash
 git clone <your-repository-url>
