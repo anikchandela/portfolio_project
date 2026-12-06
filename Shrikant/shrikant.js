@@ -1,2 +1,7 @@
+console.log("Welcome to Shrikant's Portfolio!");
 
-document.getElementById("year").innerText = new Date().getFullYear();
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        console.log("Navigating to " + link.textContent);
+    });
+});
