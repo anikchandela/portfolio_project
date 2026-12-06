@@ -115,9 +115,7 @@ portfolio_project/
 │   ├── shrikant.html
 │   └── shrikant.js
 ├── Vihan/
-│   ├── vihan.css
 │   ├── vihan.html
-│   └── vihan.js
 └── readme.md
 ```
 
