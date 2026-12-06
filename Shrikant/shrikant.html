@@ -7,172 +7,263 @@
     <title>Shrikant Kaushik | Portfolio</title>
     <link rel="stylesheet" href="shrikant.css">
 </head>
+
 <body>
 
 <header>
-    <h2>Shrikant Kaushik<span>.</span></h2>
+    <a href="#home" class="logo">Shrikant<span>.</span></a>
+
     <nav id="navbar">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#socials">Profiles</a>
         <a href="#contact">Contact</a>
     </nav>
+
     <button class="menu-btn" onclick="toggleMenu()">☰</button>
 </header>
 
 
-<section id="home" class="hero">
-    <div class="hero-text">
-        <p class="tag">HELLO, WELCOME TO MY PORTFOLIO</p>
-        <h1>Hi, I'm <span>Shrikant Kaushik</span></h1>
-        <h3>Computer Science Student | Aspiring Developer</h3>
-        <p>
-            I love exploring technology, learning new skills
-            and turning creative ideas into reality.
-        </p>
-        <a href="#projects" class="btn">Explore My Work</a>
-        <a href="#contact" class="btn outline">Contact Me</a>
+<section class="hero" id="home">
 
-        <div class="socials">
-            <a href="https://github.com/shrikantkaushik0017" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/shrikant-kaushik-656861427/" target="_blank">LinkedIn</a>
+    <div class="hero-text">
+        <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Shrikant Kaushik</span></h1>
+
+        <h2>Aspiring Software Developer</h2>
+
+        <p>
+            A first-year Computer Science student passionate about
+            technology, creative ideas and building meaningful digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">Explore My Work ↗</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+
+        <div class="hero-links">
+            <a href="https://github.com/shrikantkaushik0017"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+            <a href="https://www.linkedin.com/in/shrikant-kaushik-656861427/"
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
     </div>
 
-    <img src="Profile_Pic/profile.jpeg" alt="Shrikant's Profile Photo">
+    <div class="hero-image">
+        <img src="Profile_Pic/profile.jpeg" alt="Shrikant Kaushik">
+    </div>
+
 </section>
 
 
 <section id="about">
-    <p class="tag">GET TO KNOW ME</p>
-    <h2>About Me</h2>
-    <div class="card">
+    <h2>About <span>Me</span></h2>
+
+    <div class="card about-card">
         <p>
-            I am Shrikant Kaushik, a first-year BTech Computer
-            Science and Engineering student at KIET Deemed To Be University.
-            I am passionate about technology, programming
-            and creative problem-solving.
+            I'm Shrikant Kaushik, a BTech Computer Science and Engineering student at KIET Deemed To Be University.
+            I enjoy exploring technology, learning programming and turning
+            ideas into real projects.
         </p>
+
         <p>
-            I enjoy building websites, exploring new technologies
-            and continuously improving my technical knowledge.
-            Apart from coding, I love reading books and writing poetry.
+            My interests include web development, artificial intelligence,
+            creative writing and problem-solving. I'm constantly learning
+            new skills and looking forward to building better things.
         </p>
     </div>
 </section>
 
 
 <section id="education">
-    <p class="tag">MY ACADEMIC JOURNEY</p>
-    <h2>Education</h2>
-    <div class="card">
-        <h3>Bachelor of Technology (BTech)</h3>
+    <h2>My <span>Education</span></h2>
+
+    <div class="card education-card">
+        <p class="tag">2026 — Present</p>
+        <h3>Bachelor of Technology</h3>
         <p>Computer Science and Engineering</p>
         <p>KIET Deemed To Be University</p>
-        <p>First Year | Currently Pursuing</p>
+        <span class="tech">First Year</span>
     </div>
 </section>
 
 
 <section id="skills">
-    <p class="tag">WHAT I WORK WITH</p>
-    <h2>Technical Skills</h2>
+    <h2>My <span>Skills</span></h2>
+    <p class="section-text">Technologies I'm learning and working with.</p>
+
     <div class="skills">
         <div class="skill">C++</div>
         <div class="skill">Java</div>
         <div class="skill">HTML</div>
         <div class="skill">CSS</div>
         <div class="skill">JavaScript</div>
+        <div class="skill">Git & GitHub</div>
     </div>
 </section>
 
 
 <section id="interests">
-    <p class="tag">MY AREAS OF INTEREST</p>
-    <h2>What I'm Exploring</h2>
+    <h2>My <span>Interests</span></h2>
+
     <div class="projects">
         <div class="card">
-            <h3>Web Development</h3>
-            <p>Creating websites and exploring modern web technologies.</p>
+            <h3>🌐 Web Development</h3>
+            <p>Creating interactive, responsive and user-friendly websites.</p>
         </div>
+
         <div class="card">
-            <h3>Artificial Intelligence & ML(About to begin)</h3>
-            <p>Exploring intelligent systems and the possibilities of AI.</p>
+            <h3>🤖 AI & Machine Learning(About to begin)</h3>
+            <p>Exploring intelligent systems and the future of technology.</p>
         </div>
+
         <div class="card">
-            <h3>Creative Writing</h3>
-            <p>Expressing thoughts through poetry and reading books.</p>
+            <h3>✍️ Poetry & Reading</h3>
+            <p>Expressing ideas through words and exploring different perspectives.</p>
         </div>
     </div>
 </section>
 
 
 <section id="projects">
-    <p class="tag">SOME THINGS I'VE BUILT</p>
-    <h2>My Projects</h2>
+    <h2>Featured <span>Projects</span></h2>
+    <p class="section-text">Some things I've worked on.</p>
+
     <div class="projects">
-        <div class="card">
+
+        <div class="card project-card">
+            <p class="tag">AI · Accessibility · Web</p>
             <h3>SilentAlert</h3>
             <p>
                 An accessibility-focused web application that converts
                 supported environmental sound detections into visual alerts.
             </p>
-            <p class="tech">MediaPipe Audio | JavaScript | HTML | CSS</p>
+
+            <div class="tech">HTML · CSS · JavaScript · MediaPipe</div>
+
             <a href="https://github.com/shrikantkaushik0017/Innotech"
-               target="_blank">View on GitHub ↗</a>
+               target="_blank" rel="noopener noreferrer" class="project-link">
+                View Project ↗
+            </a>
         </div>
 
-        <div class="card">
+        <div class="card project-card">
+            <p class="tag">Web Development</p>
             <h3>StudentFolio</h3>
             <p>
-                A collaborative student portfolio website where
-                students can showcase their skills, education and projects.
+                A collaborative student portfolio website showcasing
+                individual profiles, skills and projects.
             </p>
-            <p class="tech">HTML | CSS | JavaScript</p>
+
+            <div class="tech">HTML · CSS · JavaScript · GitHub</div>
+
+            <a href="https://github.com/shrikantkaushik0017"
+               target="_blank" rel="noopener noreferrer" class="project-link">
+                Explore GitHub ↗
+            </a>
         </div>
+
     </div>
 </section>
 
 
 <section id="learning">
-    <p class="tag">ALWAYS IMPROVING</p>
-    <h2>Currently Learning</h2>
+    <h2>Currently <span>Learning</span></h2>
+
     <div class="card">
         <p>
-            I am continuously strengthening my programming
-            fundamentals and exploring new areas of computer science.
+            I'm strengthening my programming fundamentals, improving
+            my web development skills and exploring Data Structures
+            and Algorithms along with AI and Machine Learning.
         </p>
-        <div class="skills">
-            <span class="skill">Programming</span>
-            <span class="skill">Web Development</span>
-            <span class="skill">Problem Solving</span>
-            <span class="skill">AI & ML</span>
-        </div>
+    </div>
+</section>
+
+
+<section id="socials">
+    <h2>Let's <span>Connect</span></h2>
+    <p class="section-text">Find me across the internet.</p>
+
+    <div class="social-cards">
+
+        <a href="https://github.com/shrikantkaushik0017"
+           target="_blank" rel="noopener noreferrer"
+           class="social-card github">
+
+            <div class="social-icon">GH</div>
+
+            <div class="social-info">
+                <h3>GitHub</h3>
+                <p>Explore my projects & code</p>
+                <span>@shrikantkaushik0017</span>
+            </div>
+
+            <div class="social-arrow">↗</div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/shrikant-kaushik-656861427/"
+           target="_blank" rel="noopener noreferrer"
+           class="social-card linkedin">
+
+            <div class="social-icon">in</div>
+
+            <div class="social-info">
+                <h3>LinkedIn</h3>
+                <p>Connect professionally</p>
+                <span>Shrikant Kaushik</span>
+            </div>
+
+            <div class="social-arrow">↗</div>
+        </a>
+
+        <a href="https://www.instagram.com/kaushik_xdd/"
+           target="_blank" rel="noopener noreferrer"
+           class="social-card instagram">
+
+            <div class="social-icon">IG</div>
+
+            <div class="social-info">
+                <h3>Instagram</h3>
+                <p>A glimpse of my personal side</p>
+                <span>@kaushik_xdd</span>
+            </div>
+
+            <div class="social-arrow">↗</div>
+        </a>
+
     </div>
 </section>
 
 
 <section id="contact">
-    <p class="tag">LET'S CONNECT</p>
-    <h2>Get In Touch</h2>
+    <h2>Get In <span>Touch</span></h2>
+
     <div class="card contact-card">
-        <p>Have an idea or want to connect? Feel free to reach out!</p>
-        <p>Email: <a href="mailto:kaushikshrikant8@gmail.com">
-            kaushikshrikant8@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/shrikantkaushik0017"
-            target="_blank">Visit Profile</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/shrikant-kaushik-656861427/"
-            target="_blank">Visit Profile</a></p>
+        <p>
+            Have an idea, want to collaborate or just talk about technology?
+            Feel free to reach out.
+        </p>
+
+        <a href="mailto:kaushikshrikant8@gmail.com" class="btn">
+            Send Me an Email ↗
+        </a>
+
+        <p class="email">kaushikshrikant8@gmail.com</p>
     </div>
 </section>
 
 <footer>
-    <p>© <span id="year"></span> Shrikant Kaushik. All Rights Reserved.</p>
-    <p>Designed and developed with HTML, CSS & JavaScript.</p>
+    <p>Designed & Built by <span>Shrikant Kaushik</span></p>
+    <p>© <span id="year"></span> All Rights Reserved.</p>
 </footer>
 
 <script src="shrikant.js"></script>
+
 </body>
 </html>
