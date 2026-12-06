@@ -1,7 +1,5 @@
-console.log("Welcome to Shrikant's Portfolio!");
+function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("show");
+}
 
-document.querySelectorAll("nav a").forEach(link => {
-    link.addEventListener("click", () => {
-        console.log("Navigating to " + link.textContent);
-    });
-});
+document.getElementById("year").textContent = new Date().getFullYear();
