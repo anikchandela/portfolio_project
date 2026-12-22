@@ -1799,3 +1799,452 @@ body.light-mode .dark img {
     text-decoration: none;
     color: inherit;
 }
+
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+.header {
+    z-index: 1000;
+}
+
+.header-1 {
+    max-width: 100%;
+}
+
+.section-1 {
+    min-height: 540px;
+    height: auto;
+}
+
+.section-1-a {
+    min-width: 0;
+    padding: 20px;
+}
+
+.section-1-b {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.section-1-b img {
+    display: block;
+    width: min(400px, 80%);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.section-1-a p {
+    overflow-wrap: break-word;
+}
+
+.logo {
+    flex-wrap: wrap;
+    gap: clamp(15px, 3vw, 50px);
+}
+
+.logo a {
+    display: block;
+}
+
+.workport {
+    width: calc(100% - 60px);
+    max-width: 1050px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card1 {
+    min-width: 0;
+}
+
+.card1 img {
+    max-width: calc(100% - 30px);
+}
+
+.skills-section {
+    height: auto;
+    padding-bottom: 60px;
+}
+
+.skills {
+    width: calc(100% - 200px);
+    max-width: 1200px;
+    height: auto;
+    min-height: 300px;
+    margin: 40px auto 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.skills-a,
+.skills-b {
+    min-width: 0;
+}
+
+.skills-b {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    justify-items: center;
+    padding: 15px;
+}
+
+.card2 {
+    width: 90px;
+    height: 90px;
+    margin: 15px auto;
+}
+
+.card2 img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.education {
+    height: auto;
+    padding-bottom: 60px;
+}
+
+.edu {
+    width: calc(100% - 80px);
+    max-width: 600px;
+    height: auto;
+    grid-template-columns: minmax(0, 1fr);
+    margin: 50px auto 0;
+}
+
+.edu-1,
+.edu-2 {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 130px;
+    padding-bottom: 15px;
+}
+
+.edu h2,
+.edu h3,
+.edu p {
+    overflow-wrap: break-word;
+}
+
+.contact {
+    height: auto;
+    padding-bottom: 50px;
+}
+
+.grid {
+    width: 100%;
+    min-height: 600px;
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-a {
+    min-width: 0;
+    grid-template-rows: auto;
+    align-content: center;
+    gap: 20px;
+    padding: 35px;
+}
+
+.content-1,
+.content-2,
+.content-3 {
+    width: 100%;
+    margin: 0;
+    min-width: 0;
+}
+
+.content-1,
+.content-2 {
+    height: 70px;
+}
+
+.content-3 {
+    height: 180px;
+}
+
+.content-4 {
+    height: auto;
+}
+
+.content-4 button {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 0;
+}
+
+.grid-b {
+    min-width: 0;
+    grid-template-rows: repeat(3, minmax(70px, auto));
+    align-content: center;
+    gap: 20px;
+    padding: 35px;
+}
+
+.content-5,
+.content-6,
+.content-7 {
+    width: 100%;
+    min-width: 0;
+    min-height: 70px;
+    height: auto;
+    margin: 0;
+    padding: 10px 15px;
+    gap: 15px;
+    justify-content: flex-start;
+}
+
+.con5,
+.con6,
+.con7 {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.con5 a,
+.con6 a,
+.con7 a {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 1100px) {
+
+    .header-1 {
+        gap: clamp(15px, 3vw, 35px);
+    }
+
+    .skills {
+        width: calc(100% - 80px);
+    }
+
+    .edu {
+        width: calc(100% - 80px);
+    }
+
+    .section-1-b img {
+        width: min(320px, 80%);
+    }
+
+    .grid-a {
+        padding: 25px;
+    }
+
+    .grid-b {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 65px;
+        padding: 0 8px;
+    }
+
+    .header-1 {
+        width: 100%;
+        justify-content: center;
+        gap: clamp(5px, 1.5vw, 12px);
+    }
+
+    .header-1 a {
+        font-size: 12px;
+    }
+
+    .section-1 {
+        grid-template-columns: 1fr;
+        margin-top: 65px;
+    }
+
+    .section-1-a {
+        padding: 25px 15px;
+    }
+
+    .section-1-a h3 {
+        margin-top: 25px;
+    }
+
+    .section-1-b {
+        padding: 20px 0 35px;
+    }
+
+    .section-1-b img {
+        width: min(260px, 75%);
+    }
+
+    .workport {
+        width: calc(100% - 40px);
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card1 {
+        margin: 20px 0 0;
+    }
+
+    .skills {
+        width: calc(100% - 40px);
+        grid-template-columns: 1fr;
+    }
+
+    .skills-a {
+        min-height: 130px;
+    }
+
+    .skills-b {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .card2 {
+        width: 65px;
+        height: 65px;
+    }
+
+    .card2 img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .edu {
+        width: calc(100% - 40px);
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-a,
+    .grid-b {
+        padding: 25px 20px;
+    }
+
+    .content-4 button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header-1 {
+        gap: 7px;
+    }
+
+    .header-1 a {
+        font-size: 10px;
+    }
+
+    .contactus {
+        padding: 5px 7px;
+        font-size: 9px;
+    }
+
+    .dark,
+    .dark img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .section-1-a h2 {
+        font-size: 24px;
+    }
+
+    .section-1-a h3 {
+        font-size: 19px;
+    }
+
+    .section-1-a p {
+        font-size: 13px;
+    }
+
+    .section-1-b img {
+        width: 220px;
+    }
+
+    .workport {
+        width: calc(100% - 30px);
+    }
+
+    .card1 img {
+        height: 180px;
+    }
+
+    .skills {
+        width: calc(100% - 30px);
+    }
+
+    .skills-b {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .edu {
+        width: calc(100% - 30px);
+    }
+
+    .edu-1 h2,
+    .edu-2 h2 {
+        font-size: 16px;
+    }
+
+    .edu-1 h3,
+    .edu-2 h3,
+    .edu-1 p,
+    .edu-2 p {
+        font-size: 12px;
+    }
+
+    .grid-a,
+    .grid-b {
+        padding: 20px 15px;
+    }
+
+    .con5,
+    .con6,
+    .con7 {
+        font-size: 13px;
+    }
+
+    .con5 a,
+    .con6 a,
+    .con7 a {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .header-1 {
+        gap: 5px;
+    }
+
+    .header-1 a {
+        font-size: 9px;
+    }
+
+    .contactus {
+        font-size: 8px;
+        padding: 4px;
+    }
+
+    .section-1-a h2 {
+        font-size: 21px;
+    }
+
+    .skills-b {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
