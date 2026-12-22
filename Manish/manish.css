@@ -37,6 +37,26 @@
     font-weight: 500;
 }
 
+.header-1 a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    display: block;
+    white-space: nowrap;
+}
+
+.con5 a,
+.con6 a,
+.con7 a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+
+
 .contactus{
 
     background-color: yellow;
@@ -167,77 +187,82 @@
 }
 
 
-.work-section{
-
-    background-color: #080A05;
-    height: 650px;
-}
-
-.work-section h1{
-    text-align: center;
-    padding-top: 50px;
-    color: white;
-    font-weight: 600;
-    font-family:  'Poppins', sans-serif;
-}
-
 .work-section span{
 
     color: green;
 }
 
-.workport{
-
-    display: grid;
-    grid-template-columns: 395px 395px 395px;
-    gap: 30px;
-
+.work-section {
+    background-color: #080A05;
+    height: auto;
+    padding-bottom: 80px;
 }
 
-.card1{
+.work-section h1 {
+    text-align: center;
+    padding-top: 50px;
+    color: white;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+}
 
-    height: 380px;
-    
-    margin-left: 50px;
-    margin-right: 30px;
+.workport {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: calc(100% - 60px);
+    max-width: 1050px;
+    margin: 0 auto;
+    gap: 50px;
+    align-items: stretch;
+}
+
+.card1 {
+    width: 100%;
+    min-width: 0;
+    min-height: 380px;
+    height: auto;
+    margin: 60px 0 0;
+    padding-bottom: 15px;
     border-radius: 30px;
-    margin-top: 80px;
     text-align: center;
     background: linear-gradient(135deg, #171E16, #294E25);
     transition: all 0.3s ease;
 }
 
-
-.card1:hover{
-    transform: translateY(-20px);
+.card1:hover {
+    transform: translateY(-10px);
 }
 
-.card1 h3{
+.card1 img {
+    display: block;
+    width: calc(100% - 30px);
+    height: 220px;
+    margin: 15px auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
 
+.card1 h3 {
     font-family: 'Poppins', sans-serif;
     font-size: 20px;
     font-weight: 600;
     color: #F5F5F5;
 }
 
-.card1 p{
-
-
+.card1 p {
     font-family: 'Poppins', sans-serif;
     font-size: 12px;
     font-weight: 600;
     color: #B8B8B8;
     padding: 20px;
-    
 }
 
-.card1 img{
-
-    height: 220px;
-    width: 260px;
-    border-radius: 15px;
-    margin: 15px;
-    object-fit: cover;
+.project-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
 }
 
 
@@ -1765,4 +1790,12 @@ body.light-mode .dark img {
     .workport {
         padding: 0 10px;
     }
+}
+
+.project-link {
+    display: block;
+    height: 100%;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
 }
